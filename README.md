@@ -39,5 +39,5 @@ El proyecto está organizado en capas:
 ## 📚 Estado del proyecto
 Proyecto académico en constante mejora, desarrollado como práctica de programación en Python, conexión a bases de datos MySQL y desarrollo de aplicaciones de escritorio.
 
-##👩‍💻 Autora
+## 👩‍💻 Autora
 Bryllit Bejar
