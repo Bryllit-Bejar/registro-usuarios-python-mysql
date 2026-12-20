@@ -24,6 +24,7 @@ Aplicación de escritorio desarrollada en Python con conexión a MySQL, orientad
 - MySQL como sistema gestor de base de datos.
 - Conexión mediante MySQL Connector.
 - Consultas SQL para registrar, consultar, actualizar y eliminar usuarios.
+
 El proyecto requiere configurar la conexión a la base de datos antes de su ejecución.
 
 ## 📌 Arquitectura
