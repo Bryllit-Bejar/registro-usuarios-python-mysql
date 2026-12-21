@@ -21,9 +21,10 @@ Aplicación de escritorio desarrollada en Python con conexión a MySQL, orientad
 - Visual Studio Code
 
 ## 🗄 Base de Datos
-- MySQL como sistema gestor de base de datos.
-- Conexión mediante MySQL Connector.
-- Consultas SQL para registrar, consultar, actualizar y eliminar usuarios.
+El repositorio incluye el script:
+
+sistema_registro_usuario.sql
+Conexión a base de datos Oracle mediante JDBC
 
 El proyecto requiere configurar la conexión a la base de datos antes de su ejecución.
 
