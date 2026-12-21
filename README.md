@@ -24,9 +24,8 @@ Aplicación de escritorio desarrollada en Python con conexión a MySQL, orientad
 El repositorio incluye el script:
 
 sistema_registro_usuario.sql
-Conexión a base de datos Oracle mediante JDBC
 
-El proyecto requiere configurar la conexión a la base de datos antes de su ejecución.
+Conexión a base de datos Oracle mediante JDBC
 
 ## 📌 Arquitectura
 El proyecto está organizado en capas:
