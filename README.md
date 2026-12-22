@@ -25,7 +25,7 @@ El repositorio incluye el script:
 
 - sistema_registro_usuario.sql
 
-Conexión a base de datos Oracle mediante JDBC
+Conexión a base de datos MySQL
 
 ## 📌 Arquitectura
 El proyecto está organizado en capas:
